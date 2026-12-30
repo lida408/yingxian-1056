@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#efebe0" />
+    <meta
+      name="description"
+      content="An interactive architectural study of the Sakyamuni Pagoda of Fogong Temple, built in Yingxian in 1056. Walk nine levels and explore 54 timber bracket assemblies."
+    />
+    <title>Yingxian · 1056 — The Wooden Pagoda</title>
+    <link rel="icon" href="./seal.svg" />
+    <script type="module" crossorigin src="./assets/index-DKYA0ra4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D09mXOfO.css">
+    <meta property="og:title" content="Yingxian · 1056 — Pure-Code 3D Pagoda &amp; Cycles Film (GPT-6.3 Astra)" />
+    <meta property="og:description" content="67.31m Liao Dynasty wooden pagoda rebuilt in pure Python + Three.js (5.87M triangles) &amp; Blender Cycles (25.9M triangles). Zero iron nails. Zero video AI." />
+    <meta property="og:image" content="https://lida408.github.io/yingxian-1056/og-cover.jpg" />
+    <meta property="og:url" content="https://lida408.github.io/yingxian-1056/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yingxian · 1056 — Pure-Code 3D Pagoda &amp; Cycles Film (GPT-6.3 Astra)" />
+    <meta name="twitter:description" content="67.31m Liao Dynasty wooden pagoda rebuilt in pure Python + Three.js (5.87M triangles) &amp; Blender Cycles (25.9M triangles). Zero iron nails. Zero video AI." />
+    <meta name="twitter:image" content="https://lida408.github.io/yingxian-1056/og-cover.jpg" />
+    <style>
+      #yc-film-bar {
+        position: fixed;
+        top: 86px;
+        right: var(--space, clamp(24px, 4vw, 79px));
+        z-index: 4;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 7px;
+        border-radius: 999px;
+        background: rgba(24, 20, 16, 0.88);
+        border: 1px solid rgba(236, 198, 120, 0.52);
+        box-shadow: 0 10px 30px rgba(18, 12, 4, 0.22);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        font: 600 12.5px/1 DM, -apple-system, BlinkMacSystemFont, sans-serif;
+        letter-spacing: 0.01em;
+      }
+      #yc-film-bar a {
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        height: 28px;
+        padding: 0 13px;
+        border-radius: 999px;
+        white-space: nowrap;
+        transition: background 0.2s, color 0.2s, transform 0.2s;
+      }
+      #yc-film-bar a.yc-watch {
+        background: linear-gradient(180deg, #f2cc7e, #dfb059);
+        color: #1c160e;
+        font-weight: 700;
+      }
+      #yc-film-bar a.yc-watch:hover {
+        background: linear-gradient(180deg, #f8d993, #e7bc68);
+        transform: translateY(-1px);
+      }
+      #yc-film-bar a.yc-src {
+        color: #f5ebd4;
+        border: 1px solid rgba(245, 210, 138, 0.28);
+      }
+      #yc-film-bar a.yc-src:hover {
+        background: rgba(245, 210, 138, 0.14);
+        color: #ffffff;
+      }
+      .diagnostic #yc-film-bar {
+        display: none !important;
+      }
+      @media (max-width: 760px) {
+        #yc-film-bar {
+          top: 106px;
+          left: 16px;
+          right: auto;
+          padding: 4px 6px;
+          font-size: 11.5px;
+        }
+        #yc-film-bar a {
+          height: 25px;
+          padding: 0 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      id="space"
+      aria-label="Three dimensional model of the Yingxian Wooden Pagoda"
+      tabindex="0"
+    ></canvas>
+    <div id="veil"></div>
+    <header>
+      <button id="home" class="brand" aria-label="Return to courtyard">
+        <img src="./seal.svg" alt="" width="43" height="43" />
+        <span><b lang="zh">应县木塔</b><small>YINGXIAN &nbsp; / &nbsp; 1056</small></span>
+      </button>
+      <nav class="modes" aria-label="Building state">
+        <button data-mode="today" aria-pressed="true">2026 <span>Today</span></button>
+        <button data-mode="1056" aria-pressed="false">1056 <span>Restored</span></button>
+        <button data-mode="cut" aria-pressed="false"><i data-icon="section"></i>X-ray</button>
+      </nav>
+      <div class="tools">
+        <button id="sound" title="Spatial sound" aria-label="Spatial sound" aria-pressed="false">
+          <i data-icon="mute"></i>
+        </button>
+        <button id="reset" title="Reset view (R)" aria-label="Reset view"><i data-icon="reset"></i></button>
+        <button id="info" aria-label="Guide and keyboard shortcuts" title="Guide and keyboard shortcuts">
+          ?
+        </button>
+      </div>
+    </header>
+    <nav id="yc-film-bar" aria-label="1080p Cycles film and source repository">
+      <a
+        class="yc-watch"
+        href="https://github.com/lida408/yingxian-1056/releases/download/v5.1/03_yingxian_1056_yc_showcase_final.mp4"
+        target="_blank"
+        rel="noopener noreferrer"
+      >&#9654; Watch 73s 1080p Film (V5.1)</a>
+      <a
+        class="yc-src"
+        href="https://github.com/lida408/yingxian-1056"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Source &amp; Transcript</a>
+    </nav>
+    <main>
+      <article id="intro">
+        <div class="eyebrow"><span class="dash"></span><span id="kicker">12 DAYS OF ASTRA · SHANXI, CHINA</span></div>
+        <h1 id="title">Yingxian<br /><em>Wooden Pagoda</em></h1>
+        <p id="description">
+          Five stories rise above the courtyard.<br />Four more lie hidden in the timber frame.
+        </p>
+        <button id="enter" class="primary">
+          <i data-icon="arch"></i><span>Enter the pagoda</span><i data-icon="arrow"></i>
+        </button>
+        <div id="facts">
+          <div>
+            <b>67.31 <em>m</em></b
+            ><small>HEIGHT</small>
+          </div>
+          <div><b>54</b><small>BRACKET TYPES</small></div>
+          <div><b>0</b><small>IRON NAILS</small></div>
+        </div>
+      </article>
+      <aside id="rail" aria-label="Select a level">
+        <span class="railTitle">LEVELS</span>
+        <div id="floors"></div>
+        <button id="ground" title="Courtyard" aria-label="Courtyard"><i data-icon="ground"></i></button>
+      </aside>
+      <section id="tour" class="panel" hidden>
+        <div class="eyebrow"><span class="dot"></span><span id="levelNumber"></span></div>
+        <h2 id="levelTitle"></h2>
+        <p id="levelStory"></p>
+        <div class="tourRow">
+          <button id="free"><i data-icon="fly"></i>Free flight</button
+          ><button id="exitTour" title="Return outside">Courtyard ↗</button>
+        </div>
+      </section>
+      <section id="cabinet" class="panel" hidden>
+        <div class="eyebrow"><span class="dot"></span>DOUGONG &nbsp; / &nbsp; 斗栱</div>
+        <h2>Joinery collection</h2>
+        <div class="browse">
+          <button id="prev" aria-label="Previous profile">‹</button>
+          <select id="profile" aria-label="Bracket profile"></select>
+          <button id="next" aria-label="Next profile">›</button>
+        </div>
+        <p id="grammar"></p>
+        <div class="line">
+          <label for="spread">Explode assembly</label><output id="spreadValue">0%</output>
+        </div>
+        <input id="spread" type="range" min="0" max="100" step="1" value="0" />
+        <button id="explode" class="primary"><i data-icon="split"></i><span>Separate pieces</span></button>
+        <label class="line" for="member">Inspect a timber</label>
+        <select id="member"></select>
+        <div id="dimensions"></div>
+      </section>
+      <div id="pin" hidden></div>
+      <aside id="quake" class="panel" hidden>
+        <div class="eyebrow"><span class="dot"></span>ILLUSTRATIVE MODEL</div>
+        <h2>Ground motion</h2>
+        <p>The column rings sway together. Timber joints slip, dissipating energy as friction.</p>
+        <div class="line"><span>Roof drift</span><strong id="drift">0 mm</strong></div>
+        <canvas width="546" height="126" id="trace" aria-label="Relative roof displacement"></canvas>
+        <div class="line"><span>Friction energy</span><strong id="loss">0 kJ</strong></div>
+        <div class="line"><span id="clock">0.0 s</span><span>Deflection ×6</span></div>
+        <button class="primary" id="replay"><i data-icon="wave"></i><span>Restart M 7.0</span></button>
+        <small>Synthetic motion · Educational use only</small>
+      </aside>
+    </main>
+    <footer>
+      <span id="coordinates">39°33′55″ N &nbsp; 113°10′54″ E</span>
+      <nav class="dock" aria-label="Experience">
+        <button data-view="orbit" aria-pressed="true"><i data-icon="orbit"></i>Orbit</button>
+        <button data-view="walk" aria-pressed="false"><i data-icon="steps"></i>Walk</button>
+        <button data-view="joinery" aria-pressed="false"><i data-icon="split"></i>Joinery</button>
+        <button data-view="quake" aria-pressed="false">
+          <i data-icon="wave"></i><span>Quake <small>M 7.0</small></span>
+        </button>
+      </nav>
+      <span id="hint"><i data-icon="drag"></i><span>Drag to orbit · Scroll to zoom</span></span>
+    </footer>
+    <div id="touch" hidden>
+      <button data-key="KeyA" aria-label="Move left">←</button
+      ><button data-key="KeyW" aria-label="Forward">↑</button
+      ><button data-key="KeyS" aria-label="Back">↓</button
+      ><button data-key="KeyD" aria-label="Move right">→</button
+      ><button data-key="KeyQ" aria-label="Lower">−</button
+      ><button data-key="KeyE" aria-label="Higher">+</button>
+    </div>
+    <dialog id="guide">
+      <button class="close" aria-label="Close guide">×</button>
+      <div class="eyebrow">FIELD GUIDE &nbsp; / &nbsp; 释迦塔</div>
+      <h2>Nine levels of timber</h2>
+      <p>Ying County, Shanxi · Fogong Temple · Liao dynasty</p>
+      <dl>
+        <dt>Orbit</dt>
+        <dd>
+          Drag to rotate, scroll or pinch to zoom, right-drag to pan. Double-click a surface to move the orbit
+          center.
+        </dd>
+        <dt>Walk</dt>
+        <dd>
+          Select 1F–5F or one of the four hidden floors marked H. Drag to look. Use W A S D or the arrow keys
+          to walk. Free flight adds Q / E for down and up.
+        </dd>
+        <dt>Joinery</dt>
+        <dd>
+          Choose one of 54 profiles. Pull the stack apart and select a timber for its dimensions in
+          millimeters.
+        </dd>
+        <dt>Quake</dt>
+        <dd>
+          An illustrative two-ring model responds to a synthetic pulse. “M 7.0” names the scenario. It cannot
+          predict the pagoda’s response to an earthquake.
+        </dd>
+        <dt>Keys</dt>
+        <dd>
+          1–9 select levels from the bottom. R resets the view. Esc returns to the courtyard. M toggles sound.
+        </dd>
+      </dl>
+      <p class="note">
+        Built in pure code with GPT-6.3 Astra for OpenAI × Y Combinator 12 Days of Astra (zero video
+        generation models). This reconstruction interpolates missing dimensions; the 1056 finish is a
+        hypothesis, and later inscriptions remain for orientation.
+      </p>
+    </dialog>
+    <div id="load" role="status">
+      <img src="./seal.svg" width="51" alt="" /><span>ASSEMBLING THE PAGODA</span><progress></progress>
+    </div>
+    <div id="status" aria-live="polite" class="sr"></div>
+  </body>
+</html>

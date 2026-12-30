@@ -1,0 +1,38 @@
+{
+  "wood_Diffuse.jpg": {
+    "asset": "dark_wood",
+    "size": 754754,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_diff_1k.jpg",
+    "md5": "47fa883f1bb33acc5711245f64b75975"
+  },
+  "wood_nor_gl.jpg": {
+    "asset": "dark_wood",
+    "size": 344338,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_nor_gl_1k.jpg",
+    "md5": "ca74ffa4c1b7ff5afe7316bbfa87f9a0"
+  },
+  "paving_Diffuse.jpg": {
+    "asset": "cobblestone_02",
+    "size": 816855,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_02/cobblestone_02_diff_1k.jpg",
+    "md5": "545ed2bc7c056b69e80a8914fa5595cf"
+  },
+  "paving_nor_gl.jpg": {
+    "asset": "cobblestone_02",
+    "size": 1091575,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_02/cobblestone_02_nor_gl_1k.jpg",
+    "md5": "46ed2d477b12aea521b87945e66ee978"
+  },
+  "plaster_Diffuse.jpg": {
+    "asset": "damaged_plaster",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damaged_plaster/damaged_plaster_diff_1k.jpg",
+    "md5": "a8df39b93ebece3c1c84290e3e916ec1",
+    "size": 850524
+  },
+  "plaster_nor_gl.jpg": {
+    "asset": "damaged_plaster",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damaged_plaster/damaged_plaster_nor_gl_1k.jpg",
+    "md5": "f51f2fb57309e9d1974b9841f9b605ea",
+    "size": 959148
+  }
+}
