@@ -1,0 +1,64 @@
+[
+  {
+    "detail": "web",
+    "parts": 57,
+    "frames": 204,
+    "seat_groups": 19,
+    "timed_impacts": [
+      716,
+      740,
+      764,
+      805,
+      850
+    ],
+    "unique_transforms": 1257,
+    "detached_at_landing": 0,
+    "detected_piercings": 0,
+    "measured_mm": [
+      {
+        "axis": "X",
+        "slot_mm": 163.84,
+        "stock_mm": 160.0,
+        "cheek_mm": 1.92
+      },
+      {
+        "axis": "Y",
+        "slot_mm": 163.84,
+        "stock_mm": 160.0,
+        "cheek_mm": 1.92
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "detail": "film",
+    "parts": 57,
+    "frames": 204,
+    "seat_groups": 19,
+    "timed_impacts": [
+      716,
+      740,
+      764,
+      805,
+      850
+    ],
+    "unique_transforms": 1257,
+    "detached_at_landing": 0,
+    "detected_piercings": 0,
+    "measured_mm": [
+      {
+        "axis": "X",
+        "slot_mm": 163.84,
+        "stock_mm": 160.0,
+        "cheek_mm": 1.92
+      },
+      {
+        "axis": "Y",
+        "slot_mm": 163.84,
+        "stock_mm": 160.0,
+        "cheek_mm": 1.92
+      }
+    ],
+    "status": "PASS"
+  }
+]

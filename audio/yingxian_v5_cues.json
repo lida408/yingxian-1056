@@ -1,0 +1,2548 @@
+{
+  "version": "5.0",
+  "frames": 1800,
+  "sample_rate": 48000,
+  "frame_origin": 1,
+  "samples_per_frame": 2000,
+  "fps": 24,
+  "cuts": [
+    121,
+    241,
+    301,
+    361,
+    505,
+    577,
+    685,
+    829,
+    889,
+    1045,
+    1129,
+    1260,
+    1393,
+    1561
+  ],
+  "match_in_shot_8": null,
+  "acts": [
+    {
+      "first": 1,
+      "last": 120,
+      "name": "Threshold"
+    },
+    {
+      "first": 121,
+      "last": 240,
+      "name": "Eaves"
+    },
+    {
+      "first": 241,
+      "last": 300,
+      "name": "Frost"
+    },
+    {
+      "first": 301,
+      "last": 360,
+      "name": "Cheek"
+    },
+    {
+      "first": 361,
+      "last": 504,
+      "name": "Sunbreak"
+    },
+    {
+      "first": 505,
+      "last": 576,
+      "name": "Section"
+    },
+    {
+      "first": 577,
+      "last": 684,
+      "name": "Annulus"
+    },
+    {
+      "first": 685,
+      "last": 828,
+      "name": "Courses"
+    },
+    {
+      "first": 829,
+      "last": 888,
+      "name": "Shear"
+    },
+    {
+      "first": 889,
+      "last": 1044,
+      "name": "Sanctuary"
+    },
+    {
+      "first": 1045,
+      "last": 1128,
+      "name": "Caisson"
+    },
+    {
+      "first": 1129,
+      "last": 1259,
+      "name": "Inscription"
+    },
+    {
+      "first": 1260,
+      "last": 1392,
+      "name": "Finial"
+    },
+    {
+      "first": 1393,
+      "last": 1560,
+      "name": "Ignition"
+    },
+    {
+      "first": 1561,
+      "last": 1800,
+      "name": "Vigil"
+    }
+  ],
+  "events": [
+    {
+      "frame": 1,
+      "sample": 0,
+      "seconds": 0.0,
+      "layer": "north_wind",
+      "name": "北风",
+      "design": "左后向右前横扫，近处雪粒击石，持续到 F120",
+      "target_db": -14.0,
+      "pan": -0.62,
+      "duration": 5.0,
+      "length_samples": 240000,
+      "room": "valley",
+      "send": 0.47,
+      "pan_end": 0.64,
+      "trajectory": "left rear to right front",
+      "grains": 740,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 0,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -14.0,
+      "dry_peak_sample": 97007
+    },
+    {
+      "frame": 13,
+      "sample": 24000,
+      "seconds": 0.5,
+      "layer": "gate_bell",
+      "name": "门侧小铃",
+      "design": "干脆铜舌，先近后远，避开人声首字",
+      "target_db": -17.0,
+      "pan": 0.42,
+      "duration": 2.0,
+      "length_samples": 96000,
+      "room": "valley",
+      "send": 0.88,
+      "partial_hz": 743,
+      "bell_id": 0,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.7
+        }
+      ],
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 24719
+    },
+    {
+      "frame": 22,
+      "sample": 42000,
+      "seconds": 0.875,
+      "layer": "temple",
+      "name": "远寺钟",
+      "design": "仅留谷中低泛音，给结尾同钟留记忆",
+      "target_db": -20.0,
+      "pan": -0.28,
+      "duration": 4.625,
+      "length_samples": 222000,
+      "room": "valley",
+      "send": 1.36,
+      "hum_hz": 73.42,
+      "beating_hz": 0.6607799999999999,
+      "takes": [
+        {
+          "source": "sources/gong.wav",
+          "window_s": [
+            0.53,
+            15.85
+          ],
+          "source_sample": 27902,
+          "speed": 0.5003706270627063
+        }
+      ],
+      "dry_peak_db": -20.0,
+      "dry_peak_sample": 50876
+    },
+    {
+      "frame": 42,
+      "sample": 82000,
+      "seconds": 1.7083333333333333,
+      "layer": "seismic",
+      "name": "地动",
+      "design": "38–58 Hz 土层冲击，叠 95 Hz 手机可闻谐波，随相机阻尼",
+      "target_db": -12.0,
+      "pan": 0,
+      "duration": 0.875,
+      "length_samples": 42000,
+      "room": "valley",
+      "send": 0.37,
+      "band_hz": [
+        38,
+        58
+      ],
+      "upper_hz": 95,
+      "recoil_hz": 9,
+      "dry_peak_db": -12.0,
+      "dry_peak_sample": 83104
+    },
+    {
+      "frame": 47,
+      "sample": 92000,
+      "seconds": 1.9166666666666667,
+      "layer": "canyon",
+      "name": "远炮回波",
+      "design": "远处气压波与山体回声，削去近场爆裂，尾长约 1.6 s",
+      "target_db": -16.0,
+      "pan": -0.23,
+      "duration": 1.625,
+      "length_samples": 78000,
+      "room": "valley",
+      "send": 0.22,
+      "echo_ms": [
+        196,
+        397,
+        663,
+        981,
+        1258
+      ],
+      "tail_s": 1.6,
+      "dry_peak_db": -16.0,
+      "dry_peak_sample": 93404
+    },
+    {
+      "frame": 62,
+      "sample": 122000,
+      "seconds": 2.5416666666666665,
+      "layer": "portal",
+      "name": "回稳",
+      "design": "低频退，门柱轻响，风收窄到门洞",
+      "target_db": -23.0,
+      "pan": 0.12,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.66,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            7.29,
+            7.53
+          ],
+          "source_sample": 351298,
+          "speed": 0.68
+        },
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 122000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 122127
+    },
+    {
+      "frame": 103,
+      "sample": 204000,
+      "seconds": 4.25,
+      "layer": "eaves",
+      "name": "檐铃 6",
+      "design": "铜钟沿二次轻碰，尾音接上仰镜头",
+      "target_db": -14.0,
+      "pan": -0.58,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 6,
+      "partial_hz": 740,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.8039999999999999
+        }
+      ],
+      "dry_peak_db": -14.0,
+      "dry_peak_sample": 204563
+    },
+    {
+      "frame": 121,
+      "sample": 240000,
+      "seconds": 5.0,
+      "layer": "updraft",
+      "name": "越檐",
+      "design": "气流从低墙脚抬到屋面",
+      "target_db": -21.0,
+      "pan": 0.09,
+      "duration": 5.0,
+      "length_samples": 240000,
+      "room": "valley",
+      "send": 0.48,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 240000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -21.0,
+      "dry_peak_sample": 359836
+    },
+    {
+      "frame": 193,
+      "sample": 384000,
+      "seconds": 8.0,
+      "layer": "eaves",
+      "name": "檐铃 1",
+      "design": "短撞后露出悬链颤音",
+      "target_db": -15.0,
+      "pan": 0.63,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 1,
+      "partial_hz": 779,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            8.95,
+            10.46
+          ],
+          "source_sample": 437350,
+          "speed": 0.83
+        }
+      ],
+      "dry_peak_db": -15.0,
+      "dry_peak_sample": 385650
+    },
+    {
+      "frame": 228,
+      "sample": 454000,
+      "seconds": 9.458333333333334,
+      "layer": "timber",
+      "name": "老木",
+      "design": "横纹受压，一声低哑长响",
+      "target_db": -20.0,
+      "pan": -0.42,
+      "duration": 0.9583333333333334,
+      "length_samples": 46000,
+      "room": "valley",
+      "send": 0.71,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            1.24,
+            2.02
+          ],
+          "source_sample": 63703,
+          "speed": 0.66
+        }
+      ],
+      "dry_peak_db": -20.0,
+      "dry_peak_sample": 491031
+    },
+    {
+      "frame": 241,
+      "sample": 480000,
+      "seconds": 10.0,
+      "layer": "fiber",
+      "name": "进微距",
+      "design": "风切至远场，木纤维摩擦贴近镜头",
+      "target_db": -20.0,
+      "pan": -0.52,
+      "duration": 5.0,
+      "length_samples": 240000,
+      "room": "valley",
+      "send": 0.12,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 480000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -20.0,
+      "dry_peak_sample": 497116
+    },
+    {
+      "frame": 276,
+      "sample": 550000,
+      "seconds": 11.458333333333334,
+      "layer": "eaves",
+      "name": "霜晶",
+      "design": "檐铃 8 尾部接微小冰粒剥落",
+      "target_db": -19.0,
+      "pan": -0.57,
+      "duration": 1.6666666666666667,
+      "length_samples": 80000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 8,
+      "partial_hz": 812,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.726
+        }
+      ],
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 550427
+    },
+    {
+      "frame": 301,
+      "sample": 600000,
+      "seconds": 12.5,
+      "layer": "focus",
+      "name": "焦点交接",
+      "design": "细木摩擦的高频从左侧滑至中央",
+      "target_db": -23.0,
+      "pan": -0.74,
+      "duration": 1.4583333333333333,
+      "length_samples": 70000,
+      "room": "valley",
+      "send": 0.13,
+      "pan_end": 0,
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 618966
+    },
+    {
+      "frame": 316,
+      "sample": 630000,
+      "seconds": 13.125,
+      "layer": "eaves",
+      "name": "榫缝",
+      "design": "单颗霜粒落槽，叠檐铃 8 清脆短尾",
+      "target_db": -17.0,
+      "pan": -0.26,
+      "duration": 0.8333333333333334,
+      "length_samples": 40000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 8,
+      "partial_hz": 812,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.726
+        }
+      ],
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 630105
+    },
+    {
+      "frame": 337,
+      "sample": 672000,
+      "seconds": 14.0,
+      "layer": "timber",
+      "name": "木颊",
+      "design": "低速扭曲木纹，止于锐焦",
+      "target_db": -18.0,
+      "pan": 0,
+      "duration": 0.5833333333333334,
+      "length_samples": 28000,
+      "room": "valley",
+      "send": 0.12,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            5.95,
+            6.45
+          ],
+          "source_sample": 288167,
+          "speed": 0.62
+        }
+      ],
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 689458
+    },
+    {
+      "frame": 361,
+      "sample": 720000,
+      "seconds": 15.0,
+      "layer": "pullback",
+      "name": "退镜",
+      "design": "由近及远的空气回抽，木声保留同一声像",
+      "target_db": -19.0,
+      "pan": 0,
+      "duration": 3.5,
+      "length_samples": 168000,
+      "room": "valley",
+      "send": 0.58,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 720000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 878048
+    },
+    {
+      "frame": 388,
+      "sample": 774000,
+      "seconds": 16.125,
+      "layer": "timber",
+      "name": "角梁",
+      "design": "短绷响后散开，渐入外场",
+      "target_db": -19.0,
+      "pan": 0.37,
+      "duration": 1.0833333333333333,
+      "length_samples": 52000,
+      "room": "valley",
+      "send": 0.9,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            3.19,
+            3.83
+          ],
+          "source_sample": 154470,
+          "speed": 0.76
+        }
+      ],
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 774277
+    },
+    {
+      "frame": 445,
+      "sample": 888000,
+      "seconds": 18.5,
+      "layer": "sunbreak",
+      "name": "日照穿云",
+      "design": "宽频风打开，保留屋檐下的短反射",
+      "target_db": -21.0,
+      "pan": 0.04,
+      "duration": 2.5,
+      "length_samples": 120000,
+      "room": "valley",
+      "send": 1.06,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 888000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -21.0,
+      "dry_peak_sample": 995199
+    },
+    {
+      "frame": 451,
+      "sample": 900000,
+      "seconds": 18.75,
+      "layer": "eaves",
+      "name": "檐铃 9",
+      "design": "近铃让位给整座塔的空气",
+      "target_db": -17.0,
+      "pan": 0.52,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 9,
+      "partial_hz": 848,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.856
+        }
+      ],
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 900291
+    },
+    {
+      "frame": 505,
+      "sample": 1008000,
+      "seconds": 21.0,
+      "layer": "section",
+      "name": "120° 开剖",
+      "design": "木面与空气分离的弧形扫声，39 帧展开",
+      "target_db": -13.0,
+      "pan": -0.84,
+      "duration": 1.625,
+      "length_samples": 78000,
+      "room": "tube",
+      "send": 0.62,
+      "arc_deg": 120,
+      "pan_end": 0.84,
+      "landing_frame": 544,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            1.23,
+            2.37
+          ],
+          "source_sample": 63704,
+          "speed": 0.65
+        },
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 1008000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -13.0,
+      "dry_peak_sample": 1030968
+    },
+    {
+      "frame": 523,
+      "sample": 1044000,
+      "seconds": 21.75,
+      "layer": "eaves",
+      "name": "檐铃 17",
+      "design": "向被移开的侧墙退去",
+      "target_db": -20.0,
+      "pan": 0.38,
+      "duration": 2.25,
+      "length_samples": 108000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 17,
+      "partial_hz": 698,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.8819999999999999
+        }
+      ],
+      "pan_end": 0.87,
+      "dry_peak_db": -20.0,
+      "dry_peak_sample": 1044355
+    },
+    {
+      "frame": 544,
+      "sample": 1086000,
+      "seconds": 22.625,
+      "layer": "stop",
+      "name": "断面到位",
+      "design": "钝木止动，起 72 Hz 结构共振至 F684",
+      "target_db": -15.0,
+      "pan": 0,
+      "duration": 5.875,
+      "length_samples": 282000,
+      "room": "tube",
+      "send": 0.83,
+      "resonance_hz": 72,
+      "last_frame": 684,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            11.01,
+            11.47
+          ],
+          "source_sample": 530492,
+          "speed": 0.61
+        }
+      ],
+      "dry_peak_db": -15.0,
+      "dry_peak_sample": 1086304
+    },
+    {
+      "frame": 577,
+      "sample": 1152000,
+      "seconds": 24.0,
+      "layer": "annulus",
+      "name": "入双筒",
+      "design": "外场突然收窄，木腔内反射靠近",
+      "target_db": -18.0,
+      "pan": 0,
+      "duration": 4.5,
+      "length_samples": 216000,
+      "room": "tube",
+      "send": 1.12,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 1152000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 1210454
+    },
+    {
+      "frame": 584,
+      "sample": 1166000,
+      "seconds": 24.291666666666668,
+      "layer": "timber",
+      "name": "第一圈",
+      "design": "低位木梁应力回声",
+      "target_db": -17.0,
+      "pan": -0.33,
+      "duration": 1.2916666666666667,
+      "length_samples": 62000,
+      "room": "tube",
+      "send": 1.04,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            6.45,
+            6.97
+          ],
+          "source_sample": 311748,
+          "speed": 0.68
+        }
+      ],
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 1166297
+    },
+    {
+      "frame": 610,
+      "sample": 1218000,
+      "seconds": 25.375,
+      "layer": "cross_brace",
+      "name": "第二圈",
+      "design": "两根斜材交叉的短摩擦",
+      "target_db": -18.0,
+      "pan": 0.44,
+      "duration": 1.0,
+      "length_samples": 48000,
+      "room": "tube",
+      "send": 0.88,
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 1235503
+    },
+    {
+      "frame": 636,
+      "sample": 1270000,
+      "seconds": 26.458333333333332,
+      "layer": "cavity",
+      "name": "第三圈回响",
+      "design": "腔体泛音上浮，避开第二圈标注的解说重音",
+      "target_db": -19.0,
+      "pan": 0.25,
+      "duration": 1.4583333333333333,
+      "length_samples": 70000,
+      "room": "tube",
+      "send": 0.94,
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 1290241
+    },
+    {
+      "frame": 669,
+      "sample": 1336000,
+      "seconds": 27.833333333333332,
+      "layer": "eaves",
+      "name": "第四圈与檐铃 25",
+      "design": "最高一圈的声尾引出暗房静默",
+      "target_db": -18.0,
+      "pan": 0.19,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "tube",
+      "send": 0.68,
+      "bell_id": 25,
+      "partial_hz": 767,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            8.95,
+            10.46
+          ],
+          "source_sample": 437350,
+          "speed": 0.9079999999999999
+        }
+      ],
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 1336516
+    },
+    {
+      "frame": 685,
+      "sample": 1368000,
+      "seconds": 28.5,
+      "layer": "unseat",
+      "name": "悬停",
+      "design": "抽去外风，57 件小幅离座，保留近场空气",
+      "target_db": -19.0,
+      "pan": -0.43,
+      "duration": 6.0,
+      "length_samples": 288000,
+      "room": "studio",
+      "send": 0.5,
+      "piece_count": 57,
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 1376075
+    },
+    {
+      "frame": 716,
+      "sample": 1430000,
+      "seconds": 29.791666666666668,
+      "layer": "timber",
+      "name": "LOCK 1",
+      "design": "栌斗沉落，底部宽而短",
+      "target_db": -13.2,
+      "pan": 0,
+      "duration": 0.875,
+      "length_samples": 42000,
+      "room": "studio",
+      "send": 0.61,
+      "stage": 1,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            2.01,
+            2.46
+          ],
+          "source_sample": 98239,
+          "speed": 0.72
+        }
+      ],
+      "body_hz": 118,
+      "contact_ms": [
+        0,
+        9,
+        26
+      ],
+      "pan_end": 0,
+      "dry_peak_db": -13.2,
+      "dry_peak_sample": 1430687
+    },
+    {
+      "frame": 740,
+      "sample": 1478000,
+      "seconds": 30.791666666666668,
+      "layer": "timber",
+      "name": "LOCK 2",
+      "design": "横臂入槽，偏左一声干木撞击",
+      "target_db": -12.6,
+      "pan": -0.41,
+      "duration": 0.875,
+      "length_samples": 42000,
+      "room": "studio",
+      "send": 0.61,
+      "stage": 2,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            3.19,
+            3.57
+          ],
+          "source_sample": 154470,
+          "speed": 0.91
+        }
+      ],
+      "body_hz": 165,
+      "contact_ms": [
+        0,
+        14,
+        31
+      ],
+      "pan_end": 0,
+      "dry_peak_db": -12.6,
+      "dry_peak_sample": 1478928
+    },
+    {
+      "frame": 764,
+      "sample": 1526000,
+      "seconds": 31.791666666666668,
+      "layer": "timber",
+      "name": "LOCK 3",
+      "design": "交互斗就位，双侧颊面几乎同时接触",
+      "target_db": -12.0,
+      "pan": 0.13,
+      "duration": 0.9166666666666666,
+      "length_samples": 44000,
+      "room": "studio",
+      "send": 0.61,
+      "stage": 3,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            6.46,
+            6.84
+          ],
+          "source_sample": 311748,
+          "speed": 0.83
+        }
+      ],
+      "body_hz": 146,
+      "contact_ms": [
+        0,
+        4,
+        21
+      ],
+      "pan_end": 0,
+      "dry_peak_db": -12.0,
+      "dry_peak_sample": 1526556
+    },
+    {
+      "frame": 805,
+      "sample": 1608000,
+      "seconds": 33.5,
+      "layer": "timber",
+      "name": "LOCK 4",
+      "design": "两侧下昂咬合，左右收向中间",
+      "target_db": -11.2,
+      "pan": -0.58,
+      "duration": 0.9583333333333334,
+      "length_samples": 46000,
+      "room": "studio",
+      "send": 0.61,
+      "stage": 4,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            7.535,
+            7.93
+          ],
+          "source_sample": 363501,
+          "speed": 0.69
+        }
+      ],
+      "body_hz": 126,
+      "contact_ms": [
+        0,
+        12,
+        29
+      ],
+      "pan_end": 0,
+      "dry_peak_db": -11.2,
+      "dry_peak_sample": 1608460
+    },
+    {
+      "frame": 829,
+      "sample": 1656000,
+      "seconds": 34.5,
+      "layer": "reverse",
+      "name": "反打",
+      "design": "近场声像随镜位换边，禁止加第六次扣响",
+      "target_db": -24.0,
+      "pan": 0.43,
+      "duration": 1.375,
+      "length_samples": 66000,
+      "room": "studio",
+      "send": 0.5,
+      "impact": false,
+      "mirror_of": 685,
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 1686425
+    },
+    {
+      "frame": 850,
+      "sample": 1698000,
+      "seconds": 35.375,
+      "layer": "timber",
+      "name": "LOCK 5",
+      "design": "衬方头落定，短硬木芯叠深木腔",
+      "target_db": -10.4,
+      "pan": 0.17,
+      "duration": 0.5,
+      "length_samples": 24000,
+      "room": "studio",
+      "send": 0.61,
+      "stage": 5,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            11.01,
+            11.46
+          ],
+          "source_sample": 530492,
+          "speed": 0.77
+        }
+      ],
+      "body_hz": 93,
+      "contact_ms": [
+        0,
+        8,
+        25
+      ],
+      "pan_end": 0,
+      "dry_peak_db": -10.4,
+      "dry_peak_sample": 1698050
+    },
+    {
+      "frame": 862,
+      "sample": 1722000,
+      "seconds": 35.875,
+      "layer": "shear",
+      "name": "S 波",
+      "design": "横向剪切低吟，低频留中，擦动声左右移",
+      "target_db": -15.0,
+      "pan": 0,
+      "duration": 1.0833333333333333,
+      "length_samples": 52000,
+      "room": "studio",
+      "send": 0.56,
+      "stop_frame": 888,
+      "dry_peak_db": -15.0,
+      "dry_peak_sample": 1740049
+    },
+    {
+      "frame": 865,
+      "sample": 1728000,
+      "seconds": 36.0,
+      "layer": "dust",
+      "name": "粉尘 A",
+      "design": "第一股短促木粉摩擦，与前唇同步",
+      "target_db": -19.0,
+      "pan": -0.56,
+      "duration": 0.25,
+      "length_samples": 12000,
+      "room": "studio",
+      "send": 0.3,
+      "dry_peak_db": -19.0,
+      "dry_peak_sample": 1728627
+    },
+    {
+      "frame": 873,
+      "sample": 1744000,
+      "seconds": 36.333333333333336,
+      "layer": "dust",
+      "name": "粉尘 B",
+      "design": "第二股更窄的纤维裂响",
+      "target_db": -18.0,
+      "pan": 0.66,
+      "duration": 0.16666666666666666,
+      "length_samples": 8000,
+      "room": "studio",
+      "send": 0.27,
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 1745385
+    },
+    {
+      "frame": 875,
+      "sample": 1748000,
+      "seconds": 36.416666666666664,
+      "layer": "rebound",
+      "name": "回弹",
+      "design": "只留受压吱声，F887 耗尽，F888 止",
+      "target_db": -16.0,
+      "pan": 0.24,
+      "duration": 0.5416666666666666,
+      "length_samples": 26000,
+      "room": "studio",
+      "send": 0.32,
+      "dry_peak_db": -16.0,
+      "dry_peak_sample": 1749487
+    },
+    {
+      "frame": 889,
+      "sample": 1776000,
+      "seconds": 37.0,
+      "layer": "temple",
+      "name": "殿门",
+      "design": "深铜钟远击，进入 10 s 的低声场，长尾在门后扩散",
+      "target_db": -15.0,
+      "pan": -0.11,
+      "duration": 10.0,
+      "length_samples": 480000,
+      "room": "hall",
+      "send": 1.25,
+      "hum_hz": 65.4,
+      "beating_hz": 0.5886,
+      "takes": [
+        {
+          "source": "sources/gong.wav",
+          "window_s": [
+            0.53,
+            15.85
+          ],
+          "source_sample": 27902,
+          "speed": 0.4457128712871288
+        }
+      ],
+      "dry_peak_db": -15.0,
+      "dry_peak_sample": 1782381
+    },
+    {
+      "frame": 904,
+      "sample": 1806000,
+      "seconds": 37.625,
+      "layer": "eaves",
+      "name": "檐铃 8",
+      "design": "经门洞衰减，削高频",
+      "target_db": -24.0,
+      "pan": -0.22,
+      "duration": 1.1666666666666667,
+      "length_samples": 56000,
+      "room": "hall",
+      "send": 0.68,
+      "bell_id": 8,
+      "partial_hz": 812,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.726
+        }
+      ],
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 1806789
+    },
+    {
+      "frame": 909,
+      "sample": 1816000,
+      "seconds": 37.833333333333336,
+      "layer": "timber",
+      "name": "过槛",
+      "design": "木轴和门槛受力的两层短响",
+      "target_db": -17.0,
+      "pan": 0.38,
+      "duration": 1.1666666666666667,
+      "length_samples": 56000,
+      "room": "hall",
+      "send": 0.69,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            10.4,
+            11.01
+          ],
+          "source_sample": 502335,
+          "speed": 0.77
+        }
+      ],
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 1817326
+    },
+    {
+      "frame": 928,
+      "sample": 1854000,
+      "seconds": 38.625,
+      "layer": "steps",
+      "name": "步 1–3",
+      "design": "由石面短反射过渡到殿内长尾",
+      "target_db": -21.0,
+      "pan": 0.18,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 0.15,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            0.093,
+            0.633
+          ],
+          "source_sample": 5608,
+          "speed": 0.94
+        }
+      ],
+      "dry_peak_db": -21.0,
+      "dry_peak_sample": 1854120
+    },
+    {
+      "frame": 946,
+      "sample": 1890000,
+      "seconds": 39.375,
+      "layer": "steps",
+      "name": "步 1–3",
+      "design": "由石面短反射过渡到殿内长尾",
+      "target_db": -22.0,
+      "pan": -0.162,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 0.36,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            1.25,
+            1.79
+          ],
+          "source_sample": 61335,
+          "speed": 0.954
+        }
+      ],
+      "dry_peak_db": -22.0,
+      "dry_peak_sample": 1890118
+    },
+    {
+      "frame": 966,
+      "sample": 1930000,
+      "seconds": 40.208333333333336,
+      "layer": "steps",
+      "name": "步 1–3",
+      "design": "由石面短反射过渡到殿内长尾",
+      "target_db": -23.0,
+      "pan": 0.144,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 0.57,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            2.35,
+            2.89
+          ],
+          "source_sample": 114518,
+          "speed": 0.968
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 1930083
+    },
+    {
+      "frame": 987,
+      "sample": 1972000,
+      "seconds": 41.083333333333336,
+      "layer": "steps",
+      "name": "步 4–6",
+      "design": "末步止在莲座前，逐次放轻",
+      "target_db": -23.0,
+      "pan": -0.126,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 0.78,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            3.473,
+            4.013
+          ],
+          "source_sample": 168037,
+          "speed": 0.94
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 1972052
+    },
+    {
+      "frame": 1009,
+      "sample": 2016000,
+      "seconds": 42.0,
+      "layer": "steps",
+      "name": "步 4–6",
+      "design": "末步止在莲座前，逐次放轻",
+      "target_db": -24.0,
+      "pan": 0.108,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 0.99,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            4.645,
+            5.185
+          ],
+          "source_sample": 224666,
+          "speed": 0.954
+        }
+      ],
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 2016070
+    },
+    {
+      "frame": 1030,
+      "sample": 2058000,
+      "seconds": 42.875,
+      "layer": "steps",
+      "name": "步 4–6",
+      "design": "末步止在莲座前，逐次放轻",
+      "target_db": -25.0,
+      "pan": -0.09,
+      "duration": 0.6666666666666666,
+      "length_samples": 32000,
+      "room": "hall",
+      "send": 1.2,
+      "takes": [
+        {
+          "source": "sources/steps.wav",
+          "window_s": [
+            5.754,
+            6.294
+          ],
+          "source_sample": 277669,
+          "speed": 0.968
+        }
+      ],
+      "dry_peak_db": -25.0,
+      "dry_peak_sample": 2058478
+    },
+    {
+      "frame": 1041,
+      "sample": 2080000,
+      "seconds": 43.333333333333336,
+      "layer": "timber",
+      "name": "灯芯",
+      "design": "一粒油星，极弱木响",
+      "target_db": -28.0,
+      "pan": -0.39,
+      "duration": 0.4166666666666667,
+      "length_samples": 20000,
+      "room": "hall",
+      "send": 0.51,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            7.3,
+            7.52
+          ],
+          "source_sample": 351298,
+          "speed": 1.12
+        }
+      ],
+      "dry_peak_db": -28.0,
+      "dry_peak_sample": 2080126
+    },
+    {
+      "frame": 1045,
+      "sample": 2088000,
+      "seconds": 43.5,
+      "layer": "caisson",
+      "name": "仰观",
+      "design": "留气流与穹顶反射，不用转场扫声",
+      "target_db": -29.0,
+      "pan": 0,
+      "duration": 3.5,
+      "length_samples": 168000,
+      "room": "hall",
+      "send": 1.48,
+      "dry_peak_db": -29.0,
+      "dry_peak_sample": 2150377
+    },
+    {
+      "frame": 1127,
+      "sample": 2252000,
+      "seconds": 46.916666666666664,
+      "layer": "temple",
+      "name": "大钟",
+      "design": "青铜低部先起，穿过 F1129 切点回到露天",
+      "target_db": -12.0,
+      "pan": 0.17,
+      "duration": 11.083333333333334,
+      "length_samples": 532000,
+      "room": "valley",
+      "send": 1.25,
+      "hum_hz": 73.42,
+      "beating_hz": 0.6607799999999999,
+      "takes": [
+        {
+          "source": "sources/gong.wav",
+          "window_s": [
+            0.53,
+            15.85
+          ],
+          "source_sample": 27902,
+          "speed": 0.5003706270627063
+        },
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 2252000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -12.0,
+      "dry_peak_sample": 2257684
+    },
+    {
+      "frame": 1148,
+      "sample": 2294000,
+      "seconds": 47.791666666666664,
+      "layer": "inscription",
+      "name": "三匾",
+      "design": "风掠刻字，仅做极轻木纹擦音",
+      "target_db": -24.0,
+      "pan": -0.17,
+      "duration": 0.7916666666666666,
+      "length_samples": 38000,
+      "room": "valley",
+      "send": 0.25,
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 2301057
+    },
+    {
+      "frame": 1193,
+      "sample": 2384000,
+      "seconds": 49.666666666666664,
+      "layer": "inscription",
+      "name": "三匾",
+      "design": "风掠刻字，仅做极轻木纹擦音",
+      "target_db": -23.0,
+      "pan": 0.14,
+      "duration": 0.7916666666666666,
+      "length_samples": 38000,
+      "room": "valley",
+      "send": 0.25,
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 2393221
+    },
+    {
+      "frame": 1233,
+      "sample": 2464000,
+      "seconds": 51.333333333333336,
+      "layer": "inscription",
+      "name": "三匾",
+      "design": "风掠刻字，仅做极轻木纹擦音",
+      "target_db": -24.0,
+      "pan": 0.24,
+      "duration": 0.7916666666666666,
+      "length_samples": 38000,
+      "room": "valley",
+      "send": 0.25,
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 2474070
+    },
+    {
+      "frame": 1243,
+      "sample": 2484000,
+      "seconds": 51.75,
+      "layer": "eaves",
+      "name": "檐铃 24",
+      "design": "翼角一击，保持自然尾音",
+      "target_db": -18.0,
+      "pan": 0.46,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 24,
+      "partial_hz": 731,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.7779999999999999
+        }
+      ],
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 2484514
+    },
+    {
+      "frame": 1260,
+      "sample": 2518000,
+      "seconds": 52.458333333333336,
+      "layer": "chain",
+      "name": "接翼角",
+      "design": "链条张力接管木声，保持同一声像",
+      "target_db": -21.0,
+      "pan": 0.46,
+      "duration": 4.708333333333333,
+      "length_samples": 226000,
+      "room": "valley",
+      "send": 0.85,
+      "dry_peak_db": -21.0,
+      "dry_peak_sample": 2524362
+    },
+    {
+      "frame": 1309,
+      "sample": 2616000,
+      "seconds": 54.5,
+      "layer": "timber",
+      "name": "屋脊",
+      "design": "低沉榫响远退",
+      "target_db": -21.0,
+      "pan": -0.31,
+      "duration": 1.2083333333333333,
+      "length_samples": 58000,
+      "room": "valley",
+      "send": 1.23,
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            11.88,
+            12.47
+          ],
+          "source_sample": 572307,
+          "speed": 0.58
+        }
+      ],
+      "dry_peak_db": -21.0,
+      "dry_peak_sample": 2616487
+    },
+    {
+      "frame": 1324,
+      "sample": 2646000,
+      "seconds": 55.125,
+      "layer": "eaves",
+      "name": "檐铃 32、33",
+      "design": "高空双答，第二声更远",
+      "target_db": -18.0,
+      "pan": -0.54,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 32,
+      "partial_hz": 800,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.8039999999999999
+        }
+      ],
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 2646310
+    },
+    {
+      "frame": 1378,
+      "sample": 2754000,
+      "seconds": 57.375,
+      "layer": "eaves",
+      "name": "檐铃 32、33",
+      "design": "高空双答，第二声更远",
+      "target_db": -20.0,
+      "pan": 0.71,
+      "duration": 0.625,
+      "length_samples": 30000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 33,
+      "partial_hz": 617,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.9339999999999999
+        }
+      ],
+      "dry_peak_db": -20.0,
+      "dry_peak_sample": 2754517
+    },
+    {
+      "frame": 1393,
+      "sample": 2784000,
+      "seconds": 58.0,
+      "layer": "dusk",
+      "name": "入暮",
+      "design": "风低通，撤掉白天的硬早反射，留一秒期待",
+      "target_db": -23.0,
+      "pan": 0,
+      "duration": 7.0,
+      "length_samples": 336000,
+      "room": "valley",
+      "send": 0.04,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 2784000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 3115524
+    },
+    {
+      "frame": 1417,
+      "sample": 2832000,
+      "seconds": 59.0,
+      "layer": "ignition",
+      "name": "点灯 1F",
+      "design": "9.5 m，灯捻吸油、木扇开启，低而贴近",
+      "target_db": -18.0,
+      "pan": -0.17,
+      "duration": 1.9166666666666667,
+      "length_samples": 92000,
+      "room": "valley",
+      "send": 0.44,
+      "tier": 1,
+      "height_m": 9.5,
+      "components": {
+        "wick": {
+          "frame": 1417,
+          "sample": 2832000
+        },
+        "shutter": {
+          "frame": 1419,
+          "sample": 2836000
+        },
+        "glow_peak": {
+          "frame": 1422,
+          "sample": 2842000
+        },
+        "steady": {
+          "frame": 1436,
+          "sample": 2870000
+        }
+      },
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            1.433,
+            1.72
+          ],
+          "source_sample": 70736,
+          "speed": 1.13
+        }
+      ],
+      "glow_hz": 146.83,
+      "dry_peak_db": -18.0,
+      "dry_peak_sample": 2836060
+    },
+    {
+      "frame": 1446,
+      "sample": 2890000,
+      "seconds": 60.208333333333336,
+      "layer": "ignition",
+      "name": "点灯 2F",
+      "design": "22.0 m，灯捻轻爆，右侧窗格微振",
+      "target_db": -17.0,
+      "pan": 0.34,
+      "duration": 1.9166666666666667,
+      "length_samples": 92000,
+      "room": "valley",
+      "send": 0.538,
+      "tier": 2,
+      "height_m": 22.0,
+      "components": {
+        "wick": {
+          "frame": 1446,
+          "sample": 2890000
+        },
+        "shutter": {
+          "frame": 1448,
+          "sample": 2894000
+        },
+        "glow_peak": {
+          "frame": 1451,
+          "sample": 2900000
+        },
+        "steady": {
+          "frame": 1465,
+          "sample": 2928000
+        }
+      },
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            5.95,
+            6.26
+          ],
+          "source_sample": 288167,
+          "speed": 1.0179999999999998
+        }
+      ],
+      "glow_hz": 220.25,
+      "dry_peak_db": -17.0,
+      "dry_peak_sample": 2894201
+    },
+    {
+      "frame": 1458,
+      "sample": 2914000,
+      "seconds": 60.708333333333336,
+      "layer": "eaves",
+      "name": "檐铃 40、47",
+      "design": "隔层细响，避开点火瞬态",
+      "target_db": -24.0,
+      "pan": -0.57,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 40,
+      "partial_hz": 650,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            8.95,
+            10.46
+          ],
+          "source_sample": 437350,
+          "speed": 0.83
+        }
+      ],
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 2914383
+    },
+    {
+      "frame": 1468,
+      "sample": 2934000,
+      "seconds": 61.125,
+      "layer": "eaves",
+      "name": "檐铃 40、47",
+      "design": "隔层细响，避开点火瞬态",
+      "target_db": -24.0,
+      "pan": 0.41,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 47,
+      "partial_hz": 683,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.726
+        }
+      ],
+      "dry_peak_db": -24.0,
+      "dry_peak_sample": 2934551
+    },
+    {
+      "frame": 1475,
+      "sample": 2948000,
+      "seconds": 61.416666666666664,
+      "layer": "ignition",
+      "name": "点灯 3F",
+      "design": "31.5 m，油灯与两面木百叶接力",
+      "target_db": -16.0,
+      "pan": -0.31,
+      "duration": 1.9166666666666667,
+      "length_samples": 92000,
+      "room": "valley",
+      "send": 0.636,
+      "tier": 3,
+      "height_m": 31.5,
+      "components": {
+        "wick": {
+          "frame": 1475,
+          "sample": 2948000
+        },
+        "shutter": {
+          "frame": 1477,
+          "sample": 2952000
+        },
+        "glow_peak": {
+          "frame": 1480,
+          "sample": 2958000
+        },
+        "steady": {
+          "frame": 1494,
+          "sample": 2986000
+        }
+      },
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            7.29,
+            7.5
+          ],
+          "source_sample": 351298,
+          "speed": 0.9059999999999999
+        }
+      ],
+      "glow_hz": 293.66,
+      "dry_peak_db": -16.0,
+      "dry_peak_sample": 2952122
+    },
+    {
+      "frame": 1504,
+      "sample": 3006000,
+      "seconds": 62.625,
+      "layer": "ignition",
+      "name": "点灯 4F",
+      "design": "40.5 m，木叶打开，檐下反射向两边伸展",
+      "target_db": -15.0,
+      "pan": 0.21,
+      "duration": 1.9166666666666667,
+      "length_samples": 92000,
+      "room": "valley",
+      "send": 0.734,
+      "tier": 4,
+      "height_m": 40.5,
+      "components": {
+        "wick": {
+          "frame": 1504,
+          "sample": 3006000
+        },
+        "shutter": {
+          "frame": 1506,
+          "sample": 3010000
+        },
+        "glow_peak": {
+          "frame": 1509,
+          "sample": 3016000
+        },
+        "steady": {
+          "frame": 1523,
+          "sample": 3044000
+        }
+      },
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            10.41,
+            10.79
+          ],
+          "source_sample": 502334,
+          "speed": 0.7939999999999998
+        }
+      ],
+      "glow_hz": 330.37,
+      "dry_peak_db": -15.0,
+      "dry_peak_sample": 3010576
+    },
+    {
+      "frame": 1520,
+      "sample": 3038000,
+      "seconds": 63.291666666666664,
+      "layer": "eaves",
+      "name": "檐铃 42",
+      "design": "单声薄铜，收在顶层点火前",
+      "target_db": -22.0,
+      "pan": 0.63,
+      "duration": 0.5416666666666666,
+      "length_samples": 26000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 42,
+      "partial_hz": 722,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            1.64,
+            3.24
+          ],
+          "source_sample": 82301,
+          "speed": 0.752
+        }
+      ],
+      "dry_peak_db": -22.0,
+      "dry_peak_sample": 3038520
+    },
+    {
+      "frame": 1533,
+      "sample": 3064000,
+      "seconds": 63.833333333333336,
+      "layer": "ignition",
+      "name": "点灯 5F",
+      "design": "49.0 m，最亮的灯芯与最长一声木扇共鸣",
+      "target_db": -14.0,
+      "pan": 0.05,
+      "duration": 1.9166666666666667,
+      "length_samples": 92000,
+      "room": "valley",
+      "send": 0.8320000000000001,
+      "tier": 5,
+      "height_m": 49.0,
+      "components": {
+        "wick": {
+          "frame": 1533,
+          "sample": 3064000
+        },
+        "shutter": {
+          "frame": 1535,
+          "sample": 3068000
+        },
+        "glow_peak": {
+          "frame": 1538,
+          "sample": 3074000
+        },
+        "steady": {
+          "frame": 1552,
+          "sample": 3102000
+        }
+      },
+      "takes": [
+        {
+          "source": "sources/timber.wav",
+          "window_s": [
+            11.89,
+            12.32
+          ],
+          "source_sample": 572307,
+          "speed": 0.6819999999999999
+        }
+      ],
+      "glow_hz": 440.49,
+      "dry_peak_db": -14.0,
+      "dry_peak_sample": 3068107
+    },
+    {
+      "frame": 1552,
+      "sample": 3102000,
+      "seconds": 64.625,
+      "layer": "temple",
+      "name": "刹尖余光",
+      "design": "寺钟收束五次呼应，保留暖尾",
+      "target_db": -13.0,
+      "pan": -0.11,
+      "duration": 9.458333333333334,
+      "length_samples": 454000,
+      "room": "valley",
+      "send": 1.01,
+      "hum_hz": 73.42,
+      "beating_hz": 0.6607799999999999,
+      "takes": [
+        {
+          "source": "sources/gong.wav",
+          "window_s": [
+            0.53,
+            15.85
+          ],
+          "source_sample": 27902,
+          "speed": 0.5003706270627063
+        }
+      ],
+      "dry_peak_db": -13.0,
+      "dry_peak_sample": 3106575
+    },
+    {
+      "frame": 1561,
+      "sample": 3120000,
+      "seconds": 65.0,
+      "layer": "city",
+      "name": "拉向全城",
+      "design": "风恢复左右宽度，窗内炉火远近分层",
+      "target_db": -23.0,
+      "pan": -0.08,
+      "duration": 4.958333333333333,
+      "length_samples": 238000,
+      "room": "valley",
+      "send": 0.42,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 3120000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 3241099
+    },
+    {
+      "frame": 1609,
+      "sample": 3216000,
+      "seconds": 67.0,
+      "layer": "eaves",
+      "name": "檐铃 43",
+      "design": "远处独响，留出末句",
+      "target_db": -23.0,
+      "pan": -0.62,
+      "duration": 2.4166666666666665,
+      "length_samples": 116000,
+      "room": "valley",
+      "send": 0.68,
+      "bell_id": 43,
+      "partial_hz": 539,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            8.95,
+            10.46
+          ],
+          "source_sample": 437350,
+          "speed": 0.8819999999999999
+        }
+      ],
+      "dry_peak_db": -23.0,
+      "dry_peak_sample": 3216592
+    },
+    {
+      "frame": 1680,
+      "sample": 3358000,
+      "seconds": 69.95833333333333,
+      "layer": "hold",
+      "name": "锁机",
+      "design": "收低风压，解说最晚 70.500 s 结束",
+      "target_db": -26.0,
+      "pan": 0,
+      "duration": 0.75,
+      "length_samples": 36000,
+      "room": "valley",
+      "send": 0.07,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 3358000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -26.0,
+      "dry_peak_sample": 3369651
+    },
+    {
+      "frame": 1698,
+      "sample": 3394000,
+      "seconds": 70.70833333333333,
+      "layer": "title",
+      "name": "题名",
+      "design": "只留火、风与钟尾",
+      "target_db": -28.0,
+      "pan": 0,
+      "duration": 4.166666666666667,
+      "length_samples": 200000,
+      "room": "valley",
+      "send": 0.03,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 3394000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -28.0,
+      "dry_peak_sample": 3399862
+    },
+    {
+      "frame": 1704,
+      "sample": 3406000,
+      "seconds": 70.95833333333333,
+      "layer": "eaves",
+      "name": "檐铃 46",
+      "design": "末次清晰铜音，衰减至 F1798",
+      "target_db": -22.0,
+      "pan": 0.32,
+      "duration": 3.9166666666666665,
+      "length_samples": 188000,
+      "room": "valley",
+      "send": 0.39,
+      "bell_id": 46,
+      "partial_hz": 647,
+      "takes": [
+        {
+          "source": "sources/bells.wav",
+          "window_s": [
+            8.95,
+            10.46
+          ],
+          "source_sample": 437350,
+          "speed": 0.9339999999999999
+        }
+      ],
+      "dry_peak_db": -22.0,
+      "dry_peak_sample": 3407833
+    },
+    {
+      "frame": 1798,
+      "sample": 3594000,
+      "seconds": 74.875,
+      "layer": "fade",
+      "name": "出黑",
+      "design": "末 100 ms 去尾，截止 75.000 s",
+      "target_db": -60.0,
+      "pan": 0,
+      "duration": 0.125,
+      "length_samples": 6000,
+      "room": "valley",
+      "send": 0,
+      "takes": [
+        {
+          "source": "sources/wind.wav",
+          "source_sample": 3594000,
+          "speed": 1
+        }
+      ],
+      "dry_peak_db": -60.0,
+      "dry_peak_sample": 3596253
+    }
+  ],
+  "score": [
+    {
+      "frame": 372,
+      "sample": 742000,
+      "stop_sample": 892000,
+      "instrument": "qin",
+      "hz": 146.83,
+      "target_db": -23,
+      "pan": -0.29,
+      "room": "valley"
+    },
+    {
+      "frame": 397,
+      "sample": 792000,
+      "stop_sample": 1004000,
+      "instrument": "cello",
+      "hz": 110.12,
+      "target_db": -26,
+      "pan": 0.16,
+      "room": "valley"
+    },
+    {
+      "frame": 419,
+      "sample": 836000,
+      "stop_sample": 980000,
+      "instrument": "qin",
+      "hz": 220.25,
+      "target_db": -26,
+      "pan": 0.31,
+      "room": "valley"
+    },
+    {
+      "frame": 446,
+      "sample": 890000,
+      "stop_sample": 1006000,
+      "instrument": "xiao",
+      "hz": 440.49,
+      "target_db": -27,
+      "pan": -0.11,
+      "room": "valley"
+    },
+    {
+      "frame": 472,
+      "sample": 942000,
+      "stop_sample": 1024000,
+      "instrument": "qin",
+      "hz": 587.32,
+      "target_db": -28,
+      "pan": -0.23,
+      "room": "valley"
+    },
+    {
+      "frame": 554,
+      "sample": 1106000,
+      "stop_sample": 1230000,
+      "instrument": "qin",
+      "hz": 110.12,
+      "target_db": -26,
+      "pan": 0.32,
+      "room": "tube"
+    },
+    {
+      "frame": 578,
+      "sample": 1154000,
+      "stop_sample": 1362000,
+      "instrument": "cello",
+      "hz": 73.415,
+      "target_db": -26,
+      "pan": -0.18,
+      "room": "tube"
+    },
+    {
+      "frame": 600,
+      "sample": 1198000,
+      "stop_sample": 1326000,
+      "instrument": "qin",
+      "hz": 220.25,
+      "target_db": -27,
+      "pan": -0.27,
+      "room": "tube"
+    },
+    {
+      "frame": 634,
+      "sample": 1266000,
+      "stop_sample": 1366000,
+      "instrument": "xiao",
+      "hz": 330.37,
+      "target_db": -28,
+      "pan": 0.19,
+      "room": "tube"
+    },
+    {
+      "frame": 650,
+      "sample": 1298000,
+      "stop_sample": 1362000,
+      "instrument": "qin",
+      "hz": 440.49,
+      "target_db": -29,
+      "pan": 0.31,
+      "room": "tube"
+    },
+    {
+      "frame": 923,
+      "sample": 1844000,
+      "stop_sample": 2074000,
+      "instrument": "cello",
+      "hz": 98,
+      "target_db": -28,
+      "pan": 0.21,
+      "room": "hall"
+    },
+    {
+      "frame": 950,
+      "sample": 1898000,
+      "stop_sample": 2060000,
+      "instrument": "qin",
+      "hz": 196,
+      "target_db": -25,
+      "pan": -0.33,
+      "room": "hall"
+    },
+    {
+      "frame": 978,
+      "sample": 1954000,
+      "stop_sample": 2118000,
+      "instrument": "xiao",
+      "hz": 392,
+      "target_db": -29,
+      "pan": 0.19,
+      "room": "hall"
+    },
+    {
+      "frame": 1014,
+      "sample": 2026000,
+      "stop_sample": 2218000,
+      "instrument": "qin",
+      "hz": 293.66,
+      "target_db": -26,
+      "pan": 0.24,
+      "room": "hall"
+    },
+    {
+      "frame": 1036,
+      "sample": 2070000,
+      "stop_sample": 2250000,
+      "instrument": "cello",
+      "hz": 146.83,
+      "target_db": -27,
+      "pan": -0.24,
+      "room": "hall"
+    },
+    {
+      "frame": 1053,
+      "sample": 2104000,
+      "stop_sample": 2228000,
+      "instrument": "xiao",
+      "hz": 440.49,
+      "target_db": -28,
+      "pan": 0.06,
+      "room": "hall"
+    },
+    {
+      "frame": 1081,
+      "sample": 2160000,
+      "stop_sample": 2256000,
+      "instrument": "qin",
+      "hz": 587.32,
+      "target_db": -28,
+      "pan": -0.22,
+      "room": "hall"
+    },
+    {
+      "frame": 1417,
+      "sample": 2832000,
+      "stop_sample": 3034000,
+      "instrument": "cello",
+      "hz": 73.415,
+      "target_db": -24,
+      "pan": -0.17,
+      "room": "valley"
+    },
+    {
+      "frame": 1418,
+      "sample": 2834000,
+      "stop_sample": 3000000,
+      "instrument": "qin",
+      "hz": 146.83,
+      "target_db": -22,
+      "pan": -0.33,
+      "room": "valley"
+    },
+    {
+      "frame": 1427,
+      "sample": 2852000,
+      "stop_sample": 2894000,
+      "instrument": "drum",
+      "hz": 68,
+      "target_db": -26,
+      "pan": 0,
+      "room": "valley"
+    },
+    {
+      "frame": 1447,
+      "sample": 2892000,
+      "stop_sample": 3034000,
+      "instrument": "qin",
+      "hz": 220.25,
+      "target_db": -22,
+      "pan": 0.24,
+      "room": "valley"
+    },
+    {
+      "frame": 1457,
+      "sample": 2912000,
+      "stop_sample": 3070000,
+      "instrument": "cello",
+      "hz": 110.12,
+      "target_db": -24,
+      "pan": 0.23,
+      "room": "valley"
+    },
+    {
+      "frame": 1467,
+      "sample": 2932000,
+      "stop_sample": 2972000,
+      "instrument": "drum",
+      "hz": 71,
+      "target_db": -26,
+      "pan": 0,
+      "room": "valley"
+    },
+    {
+      "frame": 1476,
+      "sample": 2950000,
+      "stop_sample": 3092000,
+      "instrument": "qin",
+      "hz": 293.66,
+      "target_db": -21,
+      "pan": -0.26,
+      "room": "valley"
+    },
+    {
+      "frame": 1485,
+      "sample": 2968000,
+      "stop_sample": 3112000,
+      "instrument": "xiao",
+      "hz": 330.37,
+      "target_db": -25,
+      "pan": 0.12,
+      "room": "valley"
+    },
+    {
+      "frame": 1501,
+      "sample": 3000000,
+      "stop_sample": 3176000,
+      "instrument": "cello",
+      "hz": 98,
+      "target_db": -22,
+      "pan": -0.26,
+      "room": "valley"
+    },
+    {
+      "frame": 1505,
+      "sample": 3008000,
+      "stop_sample": 3132000,
+      "instrument": "qin",
+      "hz": 392,
+      "target_db": -21,
+      "pan": 0.29,
+      "room": "valley"
+    },
+    {
+      "frame": 1515,
+      "sample": 3028000,
+      "stop_sample": 3070000,
+      "instrument": "drum",
+      "hz": 65,
+      "target_db": -25,
+      "pan": 0,
+      "room": "valley"
+    },
+    {
+      "frame": 1534,
+      "sample": 3066000,
+      "stop_sample": 3216000,
+      "instrument": "qin",
+      "hz": 440.49,
+      "target_db": -21,
+      "pan": -0.19,
+      "room": "valley"
+    },
+    {
+      "frame": 1538,
+      "sample": 3074000,
+      "stop_sample": 3184000,
+      "instrument": "xiao",
+      "hz": 440.49,
+      "target_db": -24,
+      "pan": 0.09,
+      "room": "valley"
+    },
+    {
+      "frame": 1553,
+      "sample": 3104000,
+      "stop_sample": 3278000,
+      "instrument": "cello",
+      "hz": 146.83,
+      "target_db": -22,
+      "pan": 0.22,
+      "room": "valley"
+    },
+    {
+      "frame": 1561,
+      "sample": 3120000,
+      "stop_sample": 3340000,
+      "instrument": "cello",
+      "hz": 73.415,
+      "target_db": -21,
+      "pan": -0.14,
+      "room": "valley"
+    },
+    {
+      "frame": 1564,
+      "sample": 3126000,
+      "stop_sample": 3174000,
+      "instrument": "drum",
+      "hz": 68,
+      "target_db": -24,
+      "pan": 0,
+      "room": "valley"
+    },
+    {
+      "frame": 1577,
+      "sample": 3152000,
+      "stop_sample": 3286000,
+      "instrument": "qin",
+      "hz": 587.32,
+      "target_db": -23,
+      "pan": 0.22,
+      "room": "valley"
+    },
+    {
+      "frame": 1590,
+      "sample": 3178000,
+      "stop_sample": 3332000,
+      "instrument": "xiao",
+      "hz": 392,
+      "target_db": -25,
+      "pan": 0.16,
+      "room": "valley"
+    },
+    {
+      "frame": 1612,
+      "sample": 3222000,
+      "stop_sample": 3390000,
+      "instrument": "qin",
+      "hz": 220.25,
+      "target_db": -24,
+      "pan": -0.31,
+      "room": "valley"
+    },
+    {
+      "frame": 1630,
+      "sample": 3258000,
+      "stop_sample": 3392000,
+      "instrument": "cello",
+      "hz": 110.12,
+      "target_db": -26,
+      "pan": 0.24,
+      "room": "valley"
+    },
+    {
+      "frame": 1651,
+      "sample": 3300000,
+      "stop_sample": 3394000,
+      "instrument": "qin",
+      "hz": 293.66,
+      "target_db": -27,
+      "pan": 0.17,
+      "room": "valley"
+    }
+  ],
+  "spaces": {
+    "valley": [
+      2.45,
+      [
+        31,
+        57,
+        119,
+        276,
+        427
+      ],
+      4450,
+      0.105
+    ],
+    "tube": [
+      1.22,
+      [
+        9,
+        16,
+        25,
+        31,
+        42,
+        57,
+        66,
+        85
+      ],
+      2950,
+      0.15
+    ],
+    "studio": [
+      0.22,
+      [
+        3,
+        6,
+        11,
+        17
+      ],
+      6200,
+      0.052
+    ],
+    "hall": [
+      4.6,
+      [
+        43,
+        62,
+        78,
+        111,
+        149,
+        181
+      ],
+      3300,
+      0.2
+    ]
+  },
+  "target_definition": "Peak dBFS per stereo cue before shared returns and mastering"
+}

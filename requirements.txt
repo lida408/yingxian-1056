@@ -1,0 +1,5 @@
+# Only needed for baking, comparison cameras, soundtrack and packaging QA.
+# The geometry kernel itself is standard-library Python.
+Pillow>=10.4,<13
+numpy>=1.26,<3
+scipy>=1.12,<2

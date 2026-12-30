@@ -1,0 +1,55 @@
+{
+  "note": "Verified live against https://api.polyhaven.com/assets on 2026-12-26. All assets are 100% CC0 Public Domain. Download via https://api.polyhaven.com/files/<slug> in Colab G4 setup_g4.sh.",
+  "textures": {
+    "aged_structural_timber_dougong": [
+      "dark_wood",
+      "dark_wooden_planks",
+      "brown_planks_07",
+      "brown_planks_09",
+      "fine_grained_wood"
+    ],
+    "vermilion_lacquered_columns": [
+      "lacquered_cherry_wood",
+      "brown_planks_04"
+    ],
+    "liao_clay_roof_tiles": [
+      "grey_roof_tiles",
+      "grey_roof_tiles_02",
+      "clay_roof_tiles_02",
+      "grey_roof_01"
+    ],
+    "stone_podium_and_courtyard": [
+      "byzantine_stone_wall",
+      "rustic_stone_wall_02",
+      "cobblestone_02",
+      "cobblestone_floor_001",
+      "brick_floor_02"
+    ],
+    "weathered_wall_plaster": [
+      "damaged_plaster",
+      "clay_plaster",
+      "painted_plaster_wall",
+      "grey_plaster_02"
+    ],
+    "iron_spire_and_chains": [
+      "rusty_metal",
+      "rust_coarse_01",
+      "metal_plate_02"
+    ],
+    "ancient_cypress_bark": [
+      "chinese_cedar_bark",
+      "bark_brown_02"
+    ],
+    "winter_snow_dust": [
+      "snow_02",
+      "snow_04"
+    ]
+  },
+  "hdris": {
+    "shanxi_winter_dawn_hero": "kloofendal_misty_morning_puresky",
+    "shanxi_golden_hour_1056": "belfast_sunset_puresky",
+    "crisp_winter_sky": "winter_sky",
+    "cold_snow_morning": "snow_field_2_puresky",
+    "dramatic_overcast_2026": "kloppenheim_02_puresky"
+  }
+}

@@ -1,0 +1,1568 @@
+{
+  "schema": 1,
+  "title": "佛宫寺释迦塔 · 斗栱研习目录",
+  "status": "Parametric reconstruction. Exact fabrication parameters for this model only. See audit.md.",
+  "profiles": [
+    {
+      "id": "D01",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 副阶转角铺作",
+      "zone": "veranda",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 35,
+      "span_fen": 192,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 560.0,
+        "span": 3072.0,
+        "lower": 2144.0,
+        "tie": 1536.0
+      },
+      "source": "pack tier family, reconstructed variant",
+      "turn_fen": {
+        "lower": 134,
+        "upper": 192,
+        "tie": 96,
+        "pitch": 46,
+        "lower_seat": 46,
+        "upper_seat": 65,
+        "blade": 62
+      }
+    },
+    {
+      "id": "D02",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 副阶柱头铺作",
+      "zone": "veranda",
+      "role": "column",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 35,
+      "span_fen": 92,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 560.0,
+        "span": 1472.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D03",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 副阶正面补间铺作",
+      "zone": "veranda",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 34,
+      "span_fen": 88,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 544.0,
+        "span": 1408.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D04",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 副阶斜面补间铺作",
+      "zone": "veranda",
+      "role": "diagonal",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "post",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 32,
+      "span_fen": 84,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 512.0,
+        "span": 1344.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D05",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 外檐转角铺作",
+      "zone": "outer",
+      "role": "corner",
+      "tiers": 7,
+      "chao": 2,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 33,
+      "span_fen": 92,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 528.0,
+        "span": 1472.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D06",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 外檐柱头铺作",
+      "zone": "outer",
+      "role": "column",
+      "tiers": 7,
+      "chao": 2,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 33,
+      "span_fen": 88,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 528.0,
+        "span": 1408.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D07",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 外檐正面补间铺作",
+      "zone": "outer",
+      "role": "infill",
+      "tiers": 7,
+      "chao": 2,
+      "ang": 2,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 32,
+      "span_fen": 84,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 512.0,
+        "span": 1344.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D08",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 外檐斜面补间铺作",
+      "zone": "outer",
+      "role": "diagonal",
+      "tiers": 7,
+      "chao": 2,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "post",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 30,
+      "span_fen": 80,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 480.0,
+        "span": 1280.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D09",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 外檐转角铺作",
+      "zone": "outer",
+      "role": "corner",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 34,
+      "span_fen": 90,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 527.0,
+        "span": 1395.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D10",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 外檐柱头铺作",
+      "zone": "outer",
+      "role": "column",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 34,
+      "span_fen": 86,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 527.0,
+        "span": 1333.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D11",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 外檐正面补间铺作",
+      "zone": "outer",
+      "role": "infill",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 33,
+      "span_fen": 82,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 511.5,
+        "span": 1271.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D12",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 外檐斜面补间铺作",
+      "zone": "outer",
+      "role": "diagonal",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 31,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 480.5,
+        "span": 1209.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D13",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 外檐转角铺作",
+      "zone": "outer",
+      "role": "corner",
+      "tiers": 6,
+      "chao": 1,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 33,
+      "span_fen": 86,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 495.0,
+        "span": 1290.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D14",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 外檐柱头铺作",
+      "zone": "outer",
+      "role": "column",
+      "tiers": 6,
+      "chao": 1,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 33,
+      "span_fen": 82,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 495.0,
+        "span": 1230.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D15",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 外檐正面补间铺作",
+      "zone": "outer",
+      "role": "infill",
+      "tiers": 6,
+      "chao": 1,
+      "ang": 2,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 32,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 480.0,
+        "span": 1170.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D16",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 外檐斜面补间铺作",
+      "zone": "outer",
+      "role": "diagonal",
+      "tiers": 6,
+      "chao": 1,
+      "ang": 2,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 30,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 450.0,
+        "span": 1110.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D17",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 外檐转角铺作",
+      "zone": "outer",
+      "role": "corner",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 32,
+      "span_fen": 82,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 464.0,
+        "span": 1189.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D18",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 外檐柱头铺作",
+      "zone": "outer",
+      "role": "column",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 32,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 464.0,
+        "span": 1131.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D19",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 外檐正面补间铺作",
+      "zone": "outer",
+      "role": "infill",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 31,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 449.5,
+        "span": 1073.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D20",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 外檐斜面补间铺作",
+      "zone": "outer",
+      "role": "diagonal",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 29,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 420.5,
+        "span": 1015.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D21",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 外檐转角铺作",
+      "zone": "outer",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 35,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 490.0,
+        "span": 1092.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D22",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 外檐柱头铺作",
+      "zone": "outer",
+      "role": "column",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 35,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 490.0,
+        "span": 1036.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D23",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 外檐正面补间铺作",
+      "zone": "outer",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 34,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 476.0,
+        "span": 980.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D24",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 外檐斜面补间铺作",
+      "zone": "outer",
+      "role": "diagonal",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 32,
+      "span_fen": 66,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 448.0,
+        "span": 924.0
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D25",
+      "level": 2,
+      "story": "1F_hidden",
+      "name": "2F平座层 平座转角铺作",
+      "zone": "balcony",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.75,
+      "step_fen": 34,
+      "span_fen": 86,
+      "mm": {
+        "cai_height": 236.25,
+        "cai_width": 157.5,
+        "zhi": 94.5,
+        "full": 330.75,
+        "jump": 535.5,
+        "span": 1354.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D26",
+      "level": 2,
+      "story": "1F_hidden",
+      "name": "2F平座层 平座柱头铺作",
+      "zone": "balcony",
+      "role": "column",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.75,
+      "step_fen": 34,
+      "span_fen": 82,
+      "mm": {
+        "cai_height": 236.25,
+        "cai_width": 157.5,
+        "zhi": 94.5,
+        "full": 330.75,
+        "jump": 535.5,
+        "span": 1291.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D27",
+      "level": 2,
+      "story": "1F_hidden",
+      "name": "2F平座层 平座正面补间铺作",
+      "zone": "balcony",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.75,
+      "step_fen": 33,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 236.25,
+        "cai_width": 157.5,
+        "zhi": 94.5,
+        "full": 330.75,
+        "jump": 519.75,
+        "span": 1228.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D28",
+      "level": 2,
+      "story": "1F_hidden",
+      "name": "2F平座层 平座斜面补间铺作",
+      "zone": "balcony",
+      "role": "diagonal",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.75,
+      "step_fen": 31,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 236.25,
+        "cai_width": 157.5,
+        "zhi": 94.5,
+        "full": 330.75,
+        "jump": 488.25,
+        "span": 1165.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D29",
+      "level": 4,
+      "story": "2F_hidden",
+      "name": "3F平座层 平座转角铺作",
+      "zone": "balcony",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.25,
+      "step_fen": 33,
+      "span_fen": 82,
+      "mm": {
+        "cai_height": 228.75,
+        "cai_width": 152.5,
+        "zhi": 91.5,
+        "full": 320.25,
+        "jump": 503.25,
+        "span": 1250.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D30",
+      "level": 4,
+      "story": "2F_hidden",
+      "name": "3F平座层 平座柱头铺作",
+      "zone": "balcony",
+      "role": "column",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.25,
+      "step_fen": 33,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 228.75,
+        "cai_width": 152.5,
+        "zhi": 91.5,
+        "full": 320.25,
+        "jump": 503.25,
+        "span": 1189.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D31",
+      "level": 4,
+      "story": "2F_hidden",
+      "name": "3F平座层 平座正面补间铺作",
+      "zone": "balcony",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.25,
+      "step_fen": 32,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 228.75,
+        "cai_width": 152.5,
+        "zhi": 91.5,
+        "full": 320.25,
+        "jump": 488.0,
+        "span": 1128.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D32",
+      "level": 4,
+      "story": "2F_hidden",
+      "name": "3F平座层 平座斜面补间铺作",
+      "zone": "balcony",
+      "role": "diagonal",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.25,
+      "step_fen": 30,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 228.75,
+        "cai_width": 152.5,
+        "zhi": 91.5,
+        "full": 320.25,
+        "jump": 457.5,
+        "span": 1067.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D33",
+      "level": 6,
+      "story": "3F_hidden",
+      "name": "4F平座层 平座转角铺作",
+      "zone": "balcony",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.75,
+      "step_fen": 32,
+      "span_fen": 78,
+      "mm": {
+        "cai_height": 221.25,
+        "cai_width": 147.5,
+        "zhi": 88.5,
+        "full": 309.75,
+        "jump": 472.0,
+        "span": 1150.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D34",
+      "level": 6,
+      "story": "3F_hidden",
+      "name": "4F平座层 平座柱头铺作",
+      "zone": "balcony",
+      "role": "column",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.75,
+      "step_fen": 32,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 221.25,
+        "cai_width": 147.5,
+        "zhi": 88.5,
+        "full": 309.75,
+        "jump": 472.0,
+        "span": 1091.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D35",
+      "level": 6,
+      "story": "3F_hidden",
+      "name": "4F平座层 平座正面补间铺作",
+      "zone": "balcony",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.75,
+      "step_fen": 31,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 221.25,
+        "cai_width": 147.5,
+        "zhi": 88.5,
+        "full": 309.75,
+        "jump": 457.25,
+        "span": 1032.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D36",
+      "level": 6,
+      "story": "3F_hidden",
+      "name": "4F平座层 平座斜面补间铺作",
+      "zone": "balcony",
+      "role": "diagonal",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.75,
+      "step_fen": 29,
+      "span_fen": 66,
+      "mm": {
+        "cai_height": 221.25,
+        "cai_width": 147.5,
+        "zhi": 88.5,
+        "full": 309.75,
+        "jump": 427.75,
+        "span": 973.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D37",
+      "level": 8,
+      "story": "4F_hidden",
+      "name": "5F平座层 平座转角铺作",
+      "zone": "balcony",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.25,
+      "step_fen": 35,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 213.75,
+        "cai_width": 142.5,
+        "zhi": 85.5,
+        "full": 299.25,
+        "jump": 498.75,
+        "span": 1054.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D38",
+      "level": 8,
+      "story": "4F_hidden",
+      "name": "5F平座层 平座柱头铺作",
+      "zone": "balcony",
+      "role": "column",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.25,
+      "step_fen": 35,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 213.75,
+        "cai_width": 142.5,
+        "zhi": 85.5,
+        "full": 299.25,
+        "jump": 498.75,
+        "span": 997.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D39",
+      "level": 8,
+      "story": "4F_hidden",
+      "name": "5F平座层 平座正面补间铺作",
+      "zone": "balcony",
+      "role": "infill",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.25,
+      "step_fen": 34,
+      "span_fen": 66,
+      "mm": {
+        "cai_height": 213.75,
+        "cai_width": 142.5,
+        "zhi": 85.5,
+        "full": 299.25,
+        "jump": 484.5,
+        "span": 940.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D40",
+      "level": 8,
+      "story": "4F_hidden",
+      "name": "5F平座层 平座斜面补间铺作",
+      "zone": "balcony",
+      "role": "diagonal",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "skip",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.25,
+      "step_fen": 32,
+      "span_fen": 62,
+      "mm": {
+        "cai_height": 213.75,
+        "cai_width": 142.5,
+        "zhi": 85.5,
+        "full": 299.25,
+        "jump": 456.0,
+        "span": 883.5
+      },
+      "source": "pack tier family, reconstructed variant"
+    },
+    {
+      "id": "D41",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 27,
+      "span_fen": 90,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 432.0,
+        "span": 1440.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D42",
+      "level": 1,
+      "story": "1F_visible",
+      "name": "1F 内槽正面补间铺作",
+      "zone": "inner",
+      "role": "infill",
+      "tiers": 6,
+      "chao": 2,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 16.0,
+      "step_fen": 27,
+      "span_fen": 86,
+      "mm": {
+        "cai_height": 240.0,
+        "cai_width": 160.0,
+        "zhi": 96.0,
+        "full": 336.0,
+        "jump": 432.0,
+        "span": 1376.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D43",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 30,
+      "span_fen": 88,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 465.0,
+        "span": 1364.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D44",
+      "level": 3,
+      "story": "2F_visible",
+      "name": "2F 内槽正面补间铺作",
+      "zone": "inner",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.5,
+      "step_fen": 30,
+      "span_fen": 84,
+      "mm": {
+        "cai_height": 232.5,
+        "cai_width": 155.0,
+        "zhi": 93.0,
+        "full": 325.5,
+        "jump": 465.0,
+        "span": 1302.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D45",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 1,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 29,
+      "span_fen": 84,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 435.0,
+        "span": 1260.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D46",
+      "level": 5,
+      "story": "3F_visible",
+      "name": "3F 内槽正面补间铺作",
+      "zone": "inner",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 1,
+      "ang": 1,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 15.0,
+      "step_fen": 29,
+      "span_fen": 80,
+      "mm": {
+        "cai_height": 225.0,
+        "cai_width": 150.0,
+        "zhi": 90.0,
+        "full": 315.0,
+        "jump": 435.0,
+        "span": 1200.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D47",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 28,
+      "span_fen": 80,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 406.0,
+        "span": 1160.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D48",
+      "level": 7,
+      "story": "4F_visible",
+      "name": "4F 内槽正面补间铺作",
+      "zone": "inner",
+      "role": "infill",
+      "tiers": 5,
+      "chao": 2,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.5,
+      "step_fen": 28,
+      "span_fen": 76,
+      "mm": {
+        "cai_height": 217.5,
+        "cai_width": 145.0,
+        "zhi": 87.0,
+        "full": 304.5,
+        "jump": 406.0,
+        "span": 1102.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D49",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 32,
+      "span_fen": 76,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 448.0,
+        "span": 1064.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D50",
+      "level": 9,
+      "story": "5F_visible_and_roof",
+      "name": "5F 内槽正面补间铺作",
+      "zone": "inner",
+      "role": "infill",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "hump",
+      "axes_deg": [
+        0
+      ],
+      "fen_mm": 14.0,
+      "step_fen": 32,
+      "span_fen": 72,
+      "mm": {
+        "cai_height": 210.0,
+        "cai_width": 140.0,
+        "zhi": 84.0,
+        "full": 294.0,
+        "jump": 448.0,
+        "span": 1008.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D51",
+      "level": 2,
+      "story": "1F_hidden",
+      "name": "2F平座层 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.75,
+      "step_fen": 26,
+      "span_fen": 74,
+      "mm": {
+        "cai_height": 236.25,
+        "cai_width": 157.5,
+        "zhi": 94.5,
+        "full": 330.75,
+        "jump": 409.5,
+        "span": 1165.5
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D52",
+      "level": 4,
+      "story": "2F_hidden",
+      "name": "3F平座层 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 15.25,
+      "step_fen": 25,
+      "span_fen": 72,
+      "mm": {
+        "cai_height": 228.75,
+        "cai_width": 152.5,
+        "zhi": 91.5,
+        "full": 320.25,
+        "jump": 381.25,
+        "span": 1098.0
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D53",
+      "level": 6,
+      "story": "3F_hidden",
+      "name": "4F平座层 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.75,
+      "step_fen": 25,
+      "span_fen": 70,
+      "mm": {
+        "cai_height": 221.25,
+        "cai_width": 147.5,
+        "zhi": 88.5,
+        "full": 309.75,
+        "jump": 368.75,
+        "span": 1032.5
+      },
+      "source": "inferred inner schedule"
+    },
+    {
+      "id": "D54",
+      "level": 8,
+      "story": "4F_hidden",
+      "name": "5F平座层 内槽转角铺作",
+      "zone": "inner",
+      "role": "corner",
+      "tiers": 4,
+      "chao": 1,
+      "ang": 0,
+      "rhythm": "full",
+      "plinth": "plain",
+      "axes_deg": [
+        -67.5,
+        0,
+        67.5
+      ],
+      "fen_mm": 14.25,
+      "step_fen": 24,
+      "span_fen": 68,
+      "mm": {
+        "cai_height": 213.75,
+        "cai_width": 142.5,
+        "zhi": 85.5,
+        "full": 299.25,
+        "jump": 342.0,
+        "span": 969.0
+      },
+      "source": "inferred inner schedule"
+    }
+  ]
+}

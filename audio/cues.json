@@ -1,0 +1,776 @@
+{
+  "frames": 1800,
+  "sample_rate": 48000,
+  "frame_origin": 1,
+  "samples_per_frame": 2000,
+  "fps": 24,
+  "cuts": [
+    121,
+    241,
+    301,
+    361,
+    505,
+    577,
+    685,
+    829,
+    889,
+    1045,
+    1129,
+    1260,
+    1393,
+    1561
+  ],
+  "match_in_shot_8": null,
+  "acts": [
+    {
+      "first": 1,
+      "last": 120,
+      "name": "Threshold"
+    },
+    {
+      "first": 121,
+      "last": 240,
+      "name": "Eaves"
+    },
+    {
+      "first": 241,
+      "last": 300,
+      "name": "Frost"
+    },
+    {
+      "first": 301,
+      "last": 360,
+      "name": "Cheek"
+    },
+    {
+      "first": 361,
+      "last": 504,
+      "name": "Sunbreak"
+    },
+    {
+      "first": 505,
+      "last": 576,
+      "name": "Section"
+    },
+    {
+      "first": 577,
+      "last": 684,
+      "name": "Annulus"
+    },
+    {
+      "first": 685,
+      "last": 828,
+      "name": "Courses"
+    },
+    {
+      "first": 829,
+      "last": 888,
+      "name": "Shear"
+    },
+    {
+      "first": 889,
+      "last": 1044,
+      "name": "Sanctuary"
+    },
+    {
+      "first": 1045,
+      "last": 1128,
+      "name": "Caisson"
+    },
+    {
+      "first": 1129,
+      "last": 1259,
+      "name": "Inscription"
+    },
+    {
+      "first": 1260,
+      "last": 1392,
+      "name": "Finial"
+    },
+    {
+      "first": 1393,
+      "last": 1560,
+      "name": "Ignition"
+    },
+    {
+      "first": 1561,
+      "last": 1800,
+      "name": "Vigil"
+    }
+  ],
+  "events": [
+    {
+      "frame": 1,
+      "sample": 0,
+      "seconds": 0.0,
+      "layer": "field",
+      "duration": 75,
+      "peak_db": -15,
+      "pan": 0,
+      "source": "sources/wind.wav"
+    },
+    {
+      "frame": 22,
+      "sample": 42000,
+      "seconds": 0.875,
+      "layer": "temple",
+      "duration": 13,
+      "peak_db": -8,
+      "pan": -0.28,
+      "foley": "gong",
+      "window_s": [
+        0.34,
+        15.86
+      ],
+      "speed": 0.63,
+      "source_sample": 27507
+    },
+    {
+      "frame": 103,
+      "sample": 204000,
+      "seconds": 4.25,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": -0.693,
+      "bell_id": 6,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.883,
+      "source_sample": 82258
+    },
+    {
+      "frame": 193,
+      "sample": 384000,
+      "seconds": 8.0,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 1,
+      "foley": "bells",
+      "window_s": [
+        8.91,
+        12.93
+      ],
+      "speed": 0.841,
+      "source_sample": 436980
+    },
+    {
+      "frame": 228,
+      "sample": 454000,
+      "seconds": 9.458333333333334,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": 0.5,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.64,
+      "source_sample": 351034
+    },
+    {
+      "frame": 276,
+      "sample": 550000,
+      "seconds": 11.458333333333334,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.287,
+      "bell_id": 8,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 1.072,
+      "source_sample": 82258
+    },
+    {
+      "frame": 316,
+      "sample": 630000,
+      "seconds": 13.125,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -13,
+      "pan": 0.287,
+      "bell_id": 8,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 1.03,
+      "source_sample": 82258
+    },
+    {
+      "frame": 337,
+      "sample": 672000,
+      "seconds": 14.0,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -12,
+      "pan": 0.27,
+      "foley": "timber",
+      "window_s": [
+        11.84,
+        12.56
+      ],
+      "speed": 0.8300000000000001,
+      "source_sample": 571830
+    },
+    {
+      "frame": 361,
+      "sample": 720000,
+      "seconds": 15.0,
+      "layer": "reversal",
+      "duration": 6.0,
+      "peak_db": -21,
+      "pan": -0.16
+    },
+    {
+      "frame": 388,
+      "sample": 774000,
+      "seconds": 16.125,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": -0.208,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.754,
+      "source_sample": 351034
+    },
+    {
+      "frame": 451,
+      "sample": 900000,
+      "seconds": 18.75,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 9,
+      "foley": "bells",
+      "window_s": [
+        8.91,
+        12.93
+      ],
+      "speed": 0.988,
+      "source_sample": 436980
+    },
+    {
+      "frame": 523,
+      "sample": 1044000,
+      "seconds": 21.75,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 17,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.946,
+      "source_sample": 82258
+    },
+    {
+      "frame": 584,
+      "sample": 1166000,
+      "seconds": 24.291666666666668,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": -0.495,
+      "foley": "timber",
+      "window_s": [
+        5.85,
+        6.87
+      ],
+      "speed": 0.678,
+      "source_sample": 288128
+    },
+    {
+      "frame": 669,
+      "sample": 1336000,
+      "seconds": 27.833333333333332,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 25,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.9039999999999999,
+      "source_sample": 82258
+    },
+    {
+      "frame": 685,
+      "sample": 1368000,
+      "seconds": 28.5,
+      "layer": "unseat",
+      "duration": 1.55,
+      "peak_db": -13,
+      "pan": 0.22,
+      "foley": "timber",
+      "window_s": [
+        5.85,
+        6.87
+      ],
+      "speed": 0.792,
+      "source_sample": 288128
+    },
+    {
+      "frame": 716,
+      "sample": 1430000,
+      "seconds": 29.791666666666668,
+      "layer": "timber",
+      "duration": 0.83,
+      "peak_db": -13.2,
+      "pan": -0.327,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.868,
+      "stage": 1,
+      "source_sample": 351034
+    },
+    {
+      "frame": 740,
+      "sample": 1478000,
+      "seconds": 30.791666666666668,
+      "layer": "timber",
+      "duration": 0.83,
+      "peak_db": -12.6,
+      "pan": 0.142,
+      "foley": "timber",
+      "window_s": [
+        10.03,
+        11.52
+      ],
+      "speed": 0.792,
+      "stage": 2,
+      "source_sample": 502286
+    },
+    {
+      "frame": 764,
+      "sample": 1526000,
+      "seconds": 31.791666666666668,
+      "layer": "timber",
+      "duration": 0.83,
+      "peak_db": -12.0,
+      "pan": 0.48,
+      "foley": "timber",
+      "window_s": [
+        11.84,
+        12.56
+      ],
+      "speed": 0.716,
+      "stage": 3,
+      "source_sample": 571830
+    },
+    {
+      "frame": 805,
+      "sample": 1608000,
+      "seconds": 33.5,
+      "layer": "timber",
+      "duration": 0.83,
+      "peak_db": -11.2,
+      "pan": 0.377,
+      "foley": "timber",
+      "window_s": [
+        11.84,
+        12.56
+      ],
+      "speed": 0.64,
+      "stage": 4,
+      "source_sample": 571830
+    },
+    {
+      "frame": 850,
+      "sample": 1698000,
+      "seconds": 35.375,
+      "layer": "timber",
+      "duration": 0.83,
+      "peak_db": -10.4,
+      "pan": -0.073,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.8300000000000001,
+      "stage": 5,
+      "source_sample": 351034
+    },
+    {
+      "frame": 850,
+      "sample": 1698000,
+      "seconds": 35.375,
+      "layer": "seat",
+      "duration": 1.8,
+      "peak_db": -10,
+      "pan": 0.11,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.716,
+      "source_sample": 351034
+    },
+    {
+      "frame": 889,
+      "sample": 1776000,
+      "seconds": 37.0,
+      "layer": "sanctum",
+      "duration": 10.0,
+      "peak_db": -31,
+      "pan": 0
+    },
+    {
+      "frame": 904,
+      "sample": 1806000,
+      "seconds": 37.625,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.287,
+      "bell_id": 8,
+      "foley": "bells",
+      "window_s": [
+        8.91,
+        12.93
+      ],
+      "speed": 0.862,
+      "source_sample": 436980
+    },
+    {
+      "frame": 909,
+      "sample": 1816000,
+      "seconds": 37.833333333333336,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": -0.456,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.754,
+      "source_sample": 351034
+    },
+    {
+      "frame": 928,
+      "sample": 1854000,
+      "seconds": 38.625,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -17.0,
+      "pan": 0.16,
+      "foley": "steps",
+      "window_s": [
+        0.015,
+        0.67
+      ],
+      "speed": 0.9560000000000001,
+      "source_sample": 5447
+    },
+    {
+      "frame": 946,
+      "sample": 1890000,
+      "seconds": 39.375,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -17.65,
+      "pan": -0.16,
+      "foley": "steps",
+      "window_s": [
+        1.19,
+        1.81
+      ],
+      "speed": 0.9760000000000001,
+      "source_sample": 61124
+    },
+    {
+      "frame": 966,
+      "sample": 1930000,
+      "seconds": 40.208333333333336,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -18.3,
+      "pan": 0.16,
+      "foley": "steps",
+      "window_s": [
+        2.29,
+        2.89
+      ],
+      "speed": 0.996,
+      "source_sample": 114486
+    },
+    {
+      "frame": 987,
+      "sample": 1972000,
+      "seconds": 41.083333333333336,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -18.95,
+      "pan": -0.16,
+      "foley": "steps",
+      "window_s": [
+        3.38,
+        3.93
+      ],
+      "speed": 0.936,
+      "source_sample": 167869
+    },
+    {
+      "frame": 1009,
+      "sample": 2016000,
+      "seconds": 42.0,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -19.6,
+      "pan": 0.16,
+      "foley": "steps",
+      "window_s": [
+        4.57,
+        5.18
+      ],
+      "speed": 0.9560000000000001,
+      "source_sample": 224360
+    },
+    {
+      "frame": 1030,
+      "sample": 2058000,
+      "seconds": 42.875,
+      "layer": "steps",
+      "duration": 0.68,
+      "peak_db": -20.25,
+      "pan": -0.16,
+      "foley": "steps",
+      "window_s": [
+        5.79,
+        6.42
+      ],
+      "speed": 0.9760000000000001,
+      "source_sample": 277920
+    },
+    {
+      "frame": 1041,
+      "sample": 2080000,
+      "seconds": 43.333333333333336,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": -0.42,
+      "foley": "timber",
+      "window_s": [
+        10.03,
+        11.52
+      ],
+      "speed": 0.678,
+      "source_sample": 502286
+    },
+    {
+      "frame": 1127,
+      "sample": 2252000,
+      "seconds": 46.916666666666664,
+      "layer": "temple",
+      "duration": 8,
+      "peak_db": -14,
+      "pan": 0.19,
+      "foley": "gong",
+      "window_s": [
+        0.34,
+        15.86
+      ],
+      "speed": 0.63,
+      "source_sample": 27507
+    },
+    {
+      "frame": 1243,
+      "sample": 2484000,
+      "seconds": 51.75,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.287,
+      "bell_id": 24,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.82,
+      "source_sample": 82258
+    },
+    {
+      "frame": 1309,
+      "sample": 2616000,
+      "seconds": 54.5,
+      "layer": "timber",
+      "duration": 1.73,
+      "peak_db": -17,
+      "pan": 0.002,
+      "foley": "timber",
+      "window_s": [
+        7.22,
+        8.16
+      ],
+      "speed": 0.868,
+      "source_sample": 351034
+    },
+    {
+      "frame": 1324,
+      "sample": 2646000,
+      "seconds": 55.125,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.287,
+      "bell_id": 32,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 1.051,
+      "source_sample": 82258
+    },
+    {
+      "frame": 1378,
+      "sample": 2754000,
+      "seconds": 57.375,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 33,
+      "foley": "bells",
+      "window_s": [
+        8.91,
+        12.93
+      ],
+      "speed": 1.009,
+      "source_sample": 436980
+    },
+    {
+      "frame": 1458,
+      "sample": 2914000,
+      "seconds": 60.708333333333336,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -13,
+      "pan": 0.287,
+      "bell_id": 40,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.967,
+      "source_sample": 82258
+    },
+    {
+      "frame": 1468,
+      "sample": 2934000,
+      "seconds": 61.125,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -13,
+      "pan": -0.287,
+      "bell_id": 47,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.9249999999999999,
+      "source_sample": 82258
+    },
+    {
+      "frame": 1520,
+      "sample": 3038000,
+      "seconds": 63.291666666666664,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.693,
+      "bell_id": 42,
+      "foley": "bells",
+      "window_s": [
+        8.91,
+        12.93
+      ],
+      "speed": 0.883,
+      "source_sample": 436980
+    },
+    {
+      "frame": 1552,
+      "sample": 3102000,
+      "seconds": 64.625,
+      "layer": "temple",
+      "duration": 10.375,
+      "peak_db": -7,
+      "pan": 0.23,
+      "foley": "gong",
+      "window_s": [
+        0.34,
+        15.86
+      ],
+      "speed": 0.63,
+      "source_sample": 27507
+    },
+    {
+      "frame": 1609,
+      "sample": 3216000,
+      "seconds": 67.0,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": 0.287,
+      "bell_id": 43,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 0.841,
+      "source_sample": 82258
+    },
+    {
+      "frame": 1704,
+      "sample": 3406000,
+      "seconds": 70.95833333333333,
+      "layer": "eaves",
+      "duration": 3.45,
+      "peak_db": -18,
+      "pan": -0.693,
+      "bell_id": 46,
+      "foley": "bells",
+      "window_s": [
+        1.55,
+        5.95
+      ],
+      "speed": 1.072,
+      "source_sample": 82258
+    }
+  ]
+}
